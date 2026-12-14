@@ -9,7 +9,7 @@ class check_balance:
 class withdrawl(check_balance):
     def wi(self,withdrawl_amount):
         self.withdrawl_amount=withdrawl_amount
-        if amount2<self.withdrawl_amount:
+        if amount2<self.balance:
             print(self.balance-self.withdrawl_amount)
         else:
             print("insufficient balance")
